@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="三秒记会话桥接">
+  <rect width="64" height="64" rx="14" fill="#f5efe3"/>
+  <rect x="14" y="13" width="36" height="38" rx="6" fill="#fffdf7" stroke="#94451f" stroke-width="3"/>
+  <path d="M22 24h20M22 31h20M22 38h12" stroke="#94451f" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="45" cy="45" r="10" fill="#94451f"/>
+  <path d="M45 39v12M39 45h12" stroke="#fffdf7" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

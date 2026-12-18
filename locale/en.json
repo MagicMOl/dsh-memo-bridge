@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Sanseji memo bridge",
+    "description": "Write a note to the local Sanseji desktop memo or search existing notes from any session.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-memo-bridge
+      name: 'dsh-memo-bridge'
+      config: {}

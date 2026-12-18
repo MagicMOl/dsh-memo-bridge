@@ -1,0 +1,51 @@
+{
+  "name": "dsh-memo-bridge",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "DeepSeek Harness plugin: write and search notes in the local Sanseji desktop memo from any session.",
+  "license": "MIT",
+  "author": "MagicMOl",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MagicMOl/dsh-memo-bridge.git"
+  },
+  "homepage": "https://github.com/MagicMOl/dsh-memo-bridge",
+  "bugs": {
+    "url": "https://github.com/MagicMOl/dsh-memo-bridge/issues"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "notes",
+    "memo",
+    "local-first"
+  ],
+  "scripts": {
+    "test": "node test/plugin.test.mjs",
+    "pack:check": "npm pack --dry-run"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "SECURITY.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

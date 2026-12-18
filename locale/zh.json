@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "三秒记会话桥接",
+    "description": "在任意会话里把事项写入本机三秒记，或搜索已有笔记。",
+    "detail": "docs/DETAIL.md"
+  }
+}
